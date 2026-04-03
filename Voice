@@ -1,0 +1,72 @@
+1 termux
+. pkg update
+. pkg install espeak - y
+
+
+
+
+1 Kali/Ubuntu
+.sudo apt update
+.sudo apt install espeak-y
+
+2 test voice
+.espeak "Welcome KHELM4"
+
+If you hear sound = working
+
+3. Create your voice script
+.nano ~/.config/khelm4/voice.sh
+type in 
+.#!/bin/bash
+espeak "Welcome KHELM4"
+
+Save CTRL + XY
+
+Enter
+
+4. Make it executable
+.chmod +x ~/.config/khelm4/voice.sh
+
+
+5. Auto play when terminal opens
+.nano ~/.bashrc
+
+Add this at bottorn:
+
+Bash
+
+~/.config/khelm4/voice.sh
+
+Apply
+
+Bash
+
+.source ~/.bashrc
+
+
+
+
+
+6. Make it CUSTOM (your name input)
+
+Edit:
+
+Bash
+
+nano ~/.config/khelm4/voice.sh
+
+Replace with:
+
+Bash
+
+#!/bin/bash
+
+echo "Enter your name:"
+
+read name
+
+espeak "Welcome $Khelma"
+
+
+
+
